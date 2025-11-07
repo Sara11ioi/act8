@@ -1,0 +1,298 @@
+body{
+    background-color: rgb(247, 231, 216);
+}
+header{
+        width: 1920px;
+        height: 310px;
+        overflow: hidden;
+        background-image: url(img/portada.png);
+        background-blend-mode: overlay;
+                background-color: rgb(238, 214, 182);
+        position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+  #banner {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    right: 1100px;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 9999;
+    font-family: sans-serif;
+  }
+
+
+  #botones {
+    display: flex;
+    gap: 20px;
+    margin-left: 15px;
+  }
+
+  #cookie-buttons button {
+    padding: 8px 15px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  #acepto {
+    background-color: #77ca7e;
+    color: white;
+  }
+
+  #rechazo {
+    background-color: #f44336;
+    color: white;
+  }
+
+h1{
+        text-align: center;
+        font-size: 120px;
+        color: rgb(186, 106, 52);
+        font-family:"Faculty Glyphic", sans-serif;
+        position: relative;
+            z-index: 2;
+
+}
+
+.gatito {
+    position: fixed;
+    left: 6px;
+    top: 20px;
+    animation: spin 1.5s linear infinite;
+}
+
+h2{
+        text-align: center;
+        font-size: 50px;
+       color: rgb(185, 100, 58);
+       font-family:"Faculty Glyphic", sans-serif;
+       margin-top: 80px;
+       margin-bottom: 20px;
+}
+
+h3{
+font-family: "Comfortaa", sans-serif;
+      text-align: center;
+      font-size: 25px;
+      color: rgb(52, 42, 35);
+}
+h4{
+font-family: "Comfortaa", sans-serif;
+      text-align: center;
+      font-size: 16px;
+      color: rgb(52, 42, 35);
+}
+
+footer{
+    font-family: "Spectral", serif;
+      text-align: center;
+      font-size: 16px;
+              width: 1920px;
+        height: 250px;
+      color: rgb(245, 239, 234);
+      background-color: rgb(140, 75, 42);
+}
+
+div{
+    align-items: center;
+    margin-top: 20px;
+}
+
+.menu{
+    background-color: rgb(140, 75, 42);
+            color: rgb(240, 237, 227);
+            overflow: hidden;
+            width: 1920px;
+            height: 60px;
+            position: sticky;
+            top: 0;
+            left: 0;
+                font-size: 30px;
+         
+                    
+}
+
+img{
+    border-radius: 22px 22px 22px 22px;
+-webkit-border-radius: 22px 22px 22px 22px;
+-moz-border-radius: 22px 22px 22px 22px;
+border: 0px solid #bb682e;
+        
+}
+a{
+    text-decoration: none;
+    color: #e46b2e;
+font-family: "Comfortaa", sans-serif;
+        font-size: 20px;
+}
+
+iframe{
+    align-items: center;
+}
+
+#caja {
+        width: 100px;
+        height: 100px;
+        background-color: crimson;
+        color: white;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .mover {
+        animation: moverAnim 3s infinite ease-in-out;
+    }
+ 
+    .escalar {
+        animation: escalarAnim 3s infinite ease-in-out;
+    }
+ 
+    .rotar {
+        animation: rotarAnim 3s infinite linear;
+    }
+ 
+    .color {
+        animation: colorAnim 3s infinite ease-in-out;
+    }
+    
+
+ 
+    /* Keyframes */
+    @keyframes moverAnim {
+        0% {
+            transform: translateX(0);
+        }
+        34% {
+            transform: translateX(600px);
+        }
+
+        66% {
+            transform: translateX(-600px);
+        }
+ 
+        100% {
+            transform: translateX(0px);
+        }
+    }
+
+    @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+    }
+ 
+    @keyframes escalarAnim {
+        0% {
+            transform: scale(1);
+        }
+ 
+        100% {
+            transform: scale(1.5);
+        }
+    }
+ 
+    @keyframes rotarAnim {
+        0% {
+            transform: rotate(0deg);
+        }
+ 
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+ 
+    @keyframes colorAnim {
+        0% {
+            background-color: rgb(140, 75, 42);
+        }
+ 
+        50% {
+            background-color: rgb(232, 173, 141);
+        }
+        100% {
+            background-color: rgb(140, 75, 42);
+        }
+    }
+
+
+.formulario{
+  display: flex;
+  justify-content: center;
+  align-items: center
+}
+    form {
+        width: 1100px;
+        height: 100px;
+        background-color: rgb(140, 75, 42);
+      display: flex;
+  justify-content: space-around;
+  align-items: center;
+            animation: colorAnim 3s infinite ease-in-out;
+  border-radius: 20px;
+-webkit-border-radius: 22px 22px 22px 22px;
+-moz-border-radius: 22px 22px 22px 22px;
+border: 4px solid rgb(140, 75, 42);
+            
+
+    }
+
+    label{
+        font-family: "Comfortaa", sans-serif;
+      text-align: center;
+      font-size: 16px;
+      margin-left: 15px;
+      color: rgb(255, 255, 255);
+
+    }
+
+    #name{
+        height: 35px;
+        width: 400px;
+                border: none;
+  border-radius: 10px;
+    }
+
+input[type="submit"] {
+  height: 40px;
+  width: 120px;
+  border: none;
+  border-radius: 10px;
+  background-color: #fff;
+  color: rgb(140, 75, 42);
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+.cotizacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#espacio{
+    margin-top: 180px;
+}
+
+.gatillo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.final{
+        animation: moverAnim 10s infinite ease-in-out;
+        margin-left: 10px;
+        margin-top: 200px;
+        margin-bottom: 150px;
+}

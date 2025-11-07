@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitácora Sara Delgado</title>
+        <link rel="icon" href="img/loguito.png">
+        <link rel="stylesheet" href="estillo.css"
+        type="text/css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@300&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+
+
+
+</head>
+
+<h2>Bitácora de Diseño Web</h2>
+
+<div id="banner">
+  <h4>¿Aceptas el uso completamente ético de nuestras cookies?</h4>
+  <div id="botones">
+    <button id="acepto">Acepto</button>
+    <button id="rechazo">"No" autorizo"</button>
+  </div>
+</div>
+
+<script>
+  const cookieChoice = localStorage.getItem('cookie-choice');
+  const banner = document.getElementById('cookie-banner');
+ 
+  if (cookieChoice) {
+    banner.style.display = 'none';
+  }
+ 
+  document.getElementById('acepto').addEventListener('click', () => {
+    localStorage.setItem('cookie-choice', 'accepted');
+    banner.style.display = 'none';
+    console.log("Cookies aceptadas");
+  });
+ 
+ 
+  document.getElementById('rechazo').addEventListener('click', () => {
+    localStorage.setItem('cookie-choice', 'rejected');
+    banner.style.display = 'none';
+    console.log("Cookies rechazadas");
+  });
+</script>
+
+<body>
+<header>
+    <div class="gatito">
+<img src="img/gatitoo.png" alt=""
+style="">
+    </div>
+
+</header>
+
+    <h1 id="inicio">
+        Bitácora
+    </h1>
+    
+    <div class="menu"
+       style="text-align: center; display: flex; flex-direction: row; justify-content: space-around;" >
+
+       <a href="#inicio"
+                    style="text-align: center;"
+                        style="display: inline;">Inicio</a>
+
+                    <a href="#parcial1"
+                    style="text-align: center;"
+                        style="display: inline;">Parcial I</a>
+
+                    <a href="#parcial2"
+                    style="text-align: center;"
+                        style="display: inline;">Parcial II</a>
+
+                    <a href="#proyecto2"
+                    style="text-align: center;"
+                        style="display: inline;">Proyecto II</a>
+
+                    <a href="#parcial3"
+                    style="text-align: center;"
+                        style="display: inline;">Parcial III</a>
+
+                    
+        
+    </div>
+
+    
+
+
+
+    <h2 id="parcial1">
+        Parcial I
+    </h2>
+
+<div  style="display: flex; justify-content: space-around; align-items: start;">
+   
+    <div class="uno"
+style="text-align: center;">
+    <h3>
+    1. Hipertexto, UX design y Prototipo
+    </h3>
+    <img src="img/arcane.jpg" alt=""
+    width="500px">
+</div>
+
+<div class="dos"
+style="text-align: center;">
+    <h3>
+    2. Práctica en Figma
+    </h3>
+    <img src="img/figma.png"
+    width="600px">
+</div>
+</div>
+    
+
+<div class="tres"
+style="text-align: center;">
+    <h3>
+    3. Diagrama DOM
+    </h3>
+    <img src="img/diagramadom.png"
+    width="600px">
+</div>
+
+<div class="cuatro"
+style="text-align: center;">
+<h3>
+        4. Introducción a HTML
+</h3>
+<img src="img/miprimerpagina.png"
+    width="600px"
+    style="display: inline;">
+<img src="img/ao3.jpg"
+    width="400px"
+    style="display: inline;">
+<img src="img/tetrisdiagrama.jpg"
+    width="400px"
+    style="text-align: center;">
+</div>
+
+<div class="cinco"
+style="text-align: center;">
+<h3>
+        5. Diagrama de Bitácora
+</h3>
+</h2>
+        <img src="img/bitacoradiagrama.jpg"
+    width="600px">
+</div>
+
+    <h2 id="parcial2">
+        Parcial II
+    </h2>
+
+<div class="seis"
+style="text-align: center;">
+<h3>
+        1. Bocetos
+</h3>
+<img src="img/boceto1.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/boceto2.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/boceto3.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/boceto4.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/boceto5.jpg" alt=""
+width="400px"
+style="display: inline;">
+</div>
+
+<div class="siete"
+style="text-align: center;">
+<h3>
+        2. Wireframes
+</h3>
+<img src="img/w1.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/w2.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/w3.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/w4.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/w5.jpg" alt=""
+width="400px"
+style="display: inline;">
+<img src="img/w6.jpg" alt=""
+width="400px"
+style="display: inline;">
+</div>
+
+<div class="ocho"
+style="text-align: center;">
+<h3>
+        4. Logo
+</h3>
+<img src="img/logo oficial.png" alt=""
+width="600px"
+style="display: inline;">
+</div>
+
+<div class="nueve"
+style="text-align: center;">
+<h3>
+        5. Logo y Retículas
+</h3>
+<img src="img/logoreticula.jpg" alt=""
+width="500px"
+style="display: inline;">
+<img src="img/reticula ios.jpg" alt=""
+width="500px"
+style="display: inline;">
+</div>
+
+<div class="diez"
+style="text-align: center;">
+<h3>
+        6. MockUp de Alta Fidelidad
+</h3>
+<img src="img/mock1.jpg" alt=""
+width="500px"
+style="display: inline;">
+<img src="img/mock2.jpg" alt=""
+width="500px"
+style="display: inline;">
+<img src="img/mock3.jpg" alt=""
+width="500px"
+style="display: inline;">
+<img src="img/mock4.jpg" alt=""
+width="500px"
+style="display: inline;">
+</div>
+
+<div class="once"
+style="text-align: center;">
+<h2 id="proyecto2">
+        Proyecto Parcial II
+</h2>
+<img src="img/Mockup1.jpg" alt=""
+width="600px"
+style="display: inline;">
+<h3>
+    Presentación del Proyecto:  
+</h3>
+
+<h4>
+    <a href="img/Proyecto Parcial 2 Equipo 2.pdf">Descargar PDF AURA</a>
+</h4>
+
+<iframe src="img/Proyecto Parcial 2 Equipo 2.pdf" width="1000" height="500" frameborder="0"></iframe>
+
+
+
+<h3>
+Proyecto AURA:
+</h3>
+<h4>
+<a href="https://leticiab23.github.io/AURA3/">Ir a AURA</a>
+</h4>
+
+<iframe src="https://leticiab23.github.io/AURA3/" width="1100" height="600" frameborder="0"></iframe>
+
+</div>
+
+<h2 id="parcial3">
+        Parcial III
+    </h2>
+
+<div  style="display: flex; justify-content: center; ">
+    <div class="doce">
+        <h3>
+        Hexadecimal
+    </h3>
+    <h4>
+    El color hexadecimal (hex), es una representación de colores en formato numérico. Consta de seis caracteres (dígitos del 0 al 9 y letras de la A a la F) 
+    que indican la intensidad de los colores rojo, verde y azul en diferentes proporciones. 
+</h4>
+<img src="img/hex.png" alt=""
+width="400px"
+style="align-items: center;">
+
+</div>
+
+<div class="trece">
+<h3>
+        Keywords
+</h3>
+<h4>
+    En CSS se definen más de 140 keywords, que son palabras clave para colores que puedes usar en lugar de 
+    rgb, hsl o hexadecimal. Las keywords son palabras en ingles, como: pink, lightpink, lavenderblush, crimson, etc.
+</h4>
+<img src="img/key.png" alt=""
+width="400px"
+style="align-items: center;">
+</div>
+
+<div class="catorce">
+<h3>
+        RGB
+</h3>
+<h4>
+    El RGB es un sistema de color basado en la mezcla aditiva de tres colores primarios: Rojo (Red), Verde (Green) 
+    y Azul (Blue). Es un sistema utilizado en dispositivos que emiten luz, como  
+    monitores, televisores, cámaras y otros dispositivos electrónicos
+</h4>
+<img src="img/rgb.png" alt=""
+width="400px"
+style="align-items: center;">
+</div>
+</div>
+
+<div  style="display: flex; justify-content: center; ">
+<div class="quince">
+        <h3>
+        RGBa
+    </h3>
+    <h4>
+    RGBA es un modelo de color utilizado en el desarrollo web, particularmente en CSS3, para definir colores 
+    con un canal adicional de transparencia (u opacidad). Amplía el modelo RGB tradicional
+    añadiendo un canal Alfa, que controla el nivel de transparencia del color.
+</h4>
+<img src="img/rgba.png" alt=""
+width="400px"
+style="align-items: center;">
+</div>
+
+<div class="diesiseis">
+        <h3>
+        HSL
+    </h3>
+    <h4>
+    HSL son las siglas de Hue (matiz), Saturation (saturación) y Lightness (luminosidad). 
+    Es un modelo de color que representa colores de manera intuitiva, permitiendo manipular y describir colores 
+    en el desarrollo web y en diseño gráfico digital.
+</h4>
+<img src="img/hsl.png" alt=""
+width="400px"
+style="align-items: center;">
+</div>
+
+<div class="diecisiete">
+        <h3>
+        HSLa
+    </h3>
+    <h4>
+    Al igual que con el sistema RGBa, HSLa son las siglas de Hue (matiz), Saturation (saturación) y Lightness (luminosidad), agregándole un canal Alfa (a).
+    Controlando la transparencia de color.
+</h4>
+<img src="img/hsla.png" alt=""
+width="400px"
+style="align-items: center;">
+</div>
+
+</div>
+
+<h3>
+        Ejemplos de animación
+</h3>
+
+<h4>1. Movimiento (translateX)</h4>
+    <div class="contenedor">
+        <div id="caja" class="mover">Mover</div>
+    </div>
+ 
+    <h4>2. Escala (scale)</h4>
+    <div class="contenedor">
+        <div id="caja" class="escalar">Escalar</div>
+    </div>
+ 
+    <h4>3. Rotación (rotate)</h4>
+    <div class="contenedor">
+        <div id="caja" class="rotar">Rotar</div>
+    </div>
+ 
+    <h4>4. Cambio de Color (background-color)</h4>
+    <div class="contenedor">
+        <div id="caja" class="color">Color</div>
+    </div>
+
+
+    <h3 >
+Cotizacion AURA:
+</h3>
+<div class="cotizacion">
+  <iframe src="img/Cotizacion aura.pdf" class="cotizacion" width="1000" height="500"></iframe>
+</div>
+
+    <h3 id="espacio">¡Mira este gatito!</h3>
+
+<div class="gatillo">
+<img src="img/gatillo1.png" alt="" width="500">
+</div>
+
+
+<div class="formulario">
+
+
+    <form onsubmit="mensaje(event)">
+        <label for="name">¿Qué nombre sugieres para el gatito?</label><br>
+        <input type="text" id="name" value=""  placeholder="ej. Misifus, porque así se llamaba una mascota...">
+        <input type="submit" value="Enviar">
+    </form>
+    <script>
+function mensaje(event) {
+  event.preventDefault();
+  alert(`¡Lindo nombre!`);
+}
+</script>
+
+    </div>
+
+    <div class="final">
+        <h2>¡Gracias por llegar hasta aquí!</h2>
+    </div>
+</body>
+</html>
+
+
+
+
+<footer>
+    <p>
+        Sara Michelle Delgado Vega
+    </p>
+    <p>
+        Universidad Autónoma de Ciudad Juárez
+    </p>
+        <p>
+        Bitácora - Diseño Web
+    </p>
+        <p>
+        14 de octubre 2025
+    </p>
+</footer>
+
+</body>
+</html>
